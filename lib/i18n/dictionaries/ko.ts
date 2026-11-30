@@ -130,7 +130,7 @@ export const ko: Dictionary = {
       },
       {
         title: "데이터를 처리하는 곳",
-        text: "Vercel이 앱을, Neon이 데이터베이스를 호스팅하고, Google이 사진을 읽으며(Gemini) 저희 서버가 사진 속 텍스트를 읽어요. 게임 데이터는 BoardGameGeek에서 가져오며, 사용자에 관한 정보는 그곳에 전혀 보내지 않아요.",
+        text: "Vercel이 앱을, Neon이 데이터베이스를 호스팅하고, Google이 사진을 읽어요(Gemini). 게임 데이터는 BoardGameGeek에서 가져오며, 사용자에 관한 정보는 그곳에 전혀 보내지 않아요.",
       },
       {
         title: "내 권리",
@@ -311,6 +311,7 @@ export const ko: Dictionary = {
     intro: "Meeple Scan의 모든 버전과 바뀐 점을 최신순으로 정리했어요.",
     version: "버전 {version}",
     releases: {
+      "1.2.1": ["개인정보 페이지를 최신 내용으로 고쳤어요. 1.1.2 버전부터 사진이 전송되지 않는 저희 자체 텍스트 인식 서버에 대한 설명을 뺐어요."],
       "1.2.0": ["Facebook, LinkedIn이나 채팅에서 Meeple Scan 링크를 공유하면 이제 미리보기가 사용 중인 언어로 나오고 앱 화면도 보여요."],
       "1.1.2": ["이제 사진은 Google의 Gemini만 읽어요. 저희 자체 텍스트 인식 서버로는 더 이상 전송되지 않아요."],
       "1.1.1": ["폰을 가로로 돌리면 선반 전체를 사진 한 장에 담을 수 있어요."],

@@ -130,7 +130,7 @@ export const zhHans: Dictionary = {
       },
       {
         title: "谁处理这些数据",
-        text: "Vercel托管本应用，Neon托管数据库，Google读取照片（Gemini），我们自己的服务器读取照片上的文字。游戏数据来自BoardGameGeek：不会向其发送任何关于你的信息。",
+        text: "Vercel托管本应用，Neon托管数据库，Google读取照片（Gemini）。游戏数据来自BoardGameGeek：不会向其发送任何关于你的信息。",
       },
       {
         title: "你的权利",
@@ -311,6 +311,7 @@ export const zhHans: Dictionary = {
     intro: "Meeple Scan的每个版本及其改动，按从新到旧排列。",
     version: "版本 {version}",
     releases: {
+      "1.2.1": ["隐私页面已更新：不再提及我们自己的文字识别服务器，自1.1.2版本起照片就不再经过它。"],
       "1.2.0": ["在 Facebook、LinkedIn 或聊天中分享 Meeple Scan 链接时，预览现在会使用你的语言，并展示应用的界面。"],
       "1.1.2": ["现在照片只由Google的Gemini识别，不再经过我们自己的文字识别服务器。"],
       "1.1.1": ["把手机横过来，一张照片就能拍下整个书架。"],

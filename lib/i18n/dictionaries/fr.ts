@@ -145,7 +145,7 @@ export const fr: Dictionary = {
       },
       {
         title: "Qui traite les données",
-        text: "Vercel héberge l'app, Neon héberge la base de données, Google lit les photos (Gemini) et notre propre serveur en lit le texte. Les données des jeux viennent de BoardGameGeek\u00a0: rien sur toi n'y est envoyé.",
+        text: "Vercel héberge l'app, Neon héberge la base de données et Google lit les photos (Gemini). Les données des jeux viennent de BoardGameGeek\u00a0: rien sur toi n'y est envoyé.",
       },
       {
         title: "Tes droits",
@@ -383,6 +383,9 @@ export const fr: Dictionary = {
       "Chaque version de Meeple Scan, de la plus récente à la plus ancienne, et ce qu'elle a changé.",
     version: "Version {version}",
     releases: {
+      "1.2.1": [
+        "La page de confidentialité est à jour\u00a0: elle ne parle plus de notre propre serveur de lecture de texte, par lequel tes photos ne passent plus depuis la version 1.1.2.",
+      ],
       "1.2.0": [
         "Quand tu partages un lien vers Meeple Scan sur Facebook, LinkedIn ou dans une discussion, son aperçu est maintenant dans ta langue et montre les écrans de l'appli.",
       ],

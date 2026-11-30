@@ -130,7 +130,7 @@ export const de: Dictionary = {
       },
       {
         title: "Wer die Daten verarbeitet",
-        text: "Vercel hostet die App, Neon hostet die Datenbank, Google liest die Fotos (Gemini) und unser eigener Server liest ihren Text. Die Spieldaten kommen von BoardGameGeek: Dorthin wird nichts über dich gesendet.",
+        text: "Vercel hostet die App, Neon hostet die Datenbank und Google liest die Fotos (Gemini). Die Spieldaten kommen von BoardGameGeek: Dorthin wird nichts über dich gesendet.",
       },
       {
         title: "Deine Rechte",
@@ -314,6 +314,7 @@ export const de: Dictionary = {
     intro: "Jede Version von Meeple Scan, die neueste zuerst, und was sie geändert hat.",
     version: "Version {version}",
     releases: {
+      "1.2.1": ["Die Datenschutzseite ist aktuell: Sie erwähnt unseren eigenen Texterkennungsserver nicht mehr, über den Fotos seit Version 1.1.2 nicht mehr gehen."],
       "1.2.0": ["Wenn du einen Link zu Meeple Scan auf Facebook, LinkedIn oder im Chat teilst, ist die Vorschau jetzt in deiner Sprache und zeigt die Bildschirme der App."],
       "1.1.2": ["Fotos werden jetzt nur noch von Googles Gemini gelesen: Sie gehen nicht mehr zusätzlich über unseren eigenen Texterkennungsserver."],
       "1.1.1": ["Dreh dein Handy quer, um ein ganzes Regal auf ein Foto zu bekommen."],

@@ -138,7 +138,7 @@ export const en = {
       },
       {
         title: "Who handles the data",
-        text: "Vercel hosts the app, Neon hosts the database, Google reads the photos (Gemini) and our own server reads their text. Game data comes from BoardGameGeek: nothing about you is sent there.",
+        text: "Vercel hosts the app, Neon hosts the database and Google reads the photos (Gemini). Game data comes from BoardGameGeek: nothing about you is sent there.",
       },
       {
         title: "Your rights",
@@ -320,6 +320,7 @@ export const en = {
     version: "Version {version}",
     /** What each version changed, for people using the app (not a commit log). Newest first, matching RELEASES. */
     releases: {
+      "1.2.1": ["The privacy page is up to date: it no longer mentions our own text-reading server, which photos stopped going through in version 1.1.2."],
       "1.2.0": ["When you share a Meeple Scan link on Facebook, LinkedIn or in a chat, its preview is now in your language and shows the app's screens."],
       "1.1.2": ["Photos are now read by Google's Gemini alone: they no longer go through our own text-reading server too."],
       "1.1.1": ["Turn your phone sideways to fit a whole shelf in one photo."],
