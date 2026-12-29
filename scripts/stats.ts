@@ -9,10 +9,12 @@
  */
 import pg from "pg";
 
+import { withVerifiedSsl } from "../lib/database-url.ts";
+
 const days = Number(process.argv[2] ?? 30);
 if (!Number.isInteger(days) || days < 1) throw new Error("Usage: pnpm stats [days]");
 
-const db = new pg.Client({ connectionString: process.env.DATABASE_URL });
+const db = new pg.Client({ connectionString: withVerifiedSsl(process.env.DATABASE_URL) });
 await db.connect();
 const since = `now() - interval '${days} days'`;
 const query = async (sql: string) => (await db.query(sql)).rows;

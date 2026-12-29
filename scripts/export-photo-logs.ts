@@ -15,6 +15,7 @@ import { join } from "node:path";
 import pg from "pg";
 
 import type { PhotoCorrection } from "../db/schema.ts";
+import { withVerifiedSsl } from "../lib/database-url.ts";
 import type { VisionGame } from "../lib/matching/vision-match.ts";
 
 const OUT = join(import.meta.dirname, "..", "recognition-eval", "out", "gemini-app", "real");
@@ -31,7 +32,7 @@ function gamesOnPhoto(shown: { bggId: number }[], corrections: PhotoCorrection[]
   return [...new Set(games)];
 }
 
-const db = new pg.Client({ connectionString: process.env.DATABASE_URL });
+const db = new pg.Client({ connectionString: withVerifiedSsl(process.env.DATABASE_URL) });
 await db.connect();
 const { rows } = await db.query<{
   id: string;

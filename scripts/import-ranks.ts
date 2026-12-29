@@ -12,6 +12,7 @@ import { readFileSync } from "node:fs";
 
 import pg from "pg";
 
+import { withVerifiedSsl } from "../lib/database-url.ts";
 import { normalizeName } from "../lib/matching/rank.ts";
 import { parseCsv } from "../lib/csv.ts";
 
@@ -40,7 +41,7 @@ const rows = parseCsv(csv)
   }))
   .filter((r) => r.normalized && (r.rank || (r.isExpansion && r.usersRated >= MIN_EXPANSION_RATINGS)));
 
-const client = new pg.Client({ connectionString: process.env.DATABASE_URL_UNPOOLED ?? process.env.DATABASE_URL });
+const client = new pg.Client({ connectionString: withVerifiedSsl(process.env.DATABASE_URL_UNPOOLED ?? process.env.DATABASE_URL) });
 await client.connect();
 const started = Date.now();
 for (let i = 0; i < rows.length; i += BATCH) {
