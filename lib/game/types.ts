@@ -18,7 +18,7 @@ export interface CoverGame {
 export type CoverResult =
   | { status: "matched"; games: CoverGame[]; text: string[]; logId: string }
   | { status: "not_found"; text: string[]; logId: string }
-  /** `reader`: the box reader (Gemini) is off, down or too slow. `bgg`: BoardGameGeek refused (usually too many requests). */
+  /** `reader`: the box reader (Gemini) is off, down or too slow. `bgg`: BoardGameGeek refused (usually too many requests) or didn't answer in time. */
   | { status: "unavailable"; service: "reader" | "bgg" };
 
 /**

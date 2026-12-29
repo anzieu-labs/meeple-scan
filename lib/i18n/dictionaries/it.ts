@@ -313,6 +313,7 @@ export const it: Dictionary = {
     intro: "Ogni versione di Meeple Scan, dalla più recente, e cosa ha cambiato.",
     version: "Versione {version}",
     releases: {
+      "1.2.2": ["Le foto di uno scaffale intero non si bloccano più: se BoardGameGeek è lento a rispondere, ti restano comunque i giochi trovati fino a quel momento."],
       "1.2.1": ["La pagina sulla privacy è aggiornata: non cita più il nostro server di lettura del testo, da cui le foto non passano più dalla versione 1.1.2."],
       "1.2.0": ["Quando condividi un link a Meeple Scan su Facebook, LinkedIn o in chat, l'anteprima ora è nella tua lingua e mostra le schermate dell'app."],
       "1.1.2": ["Ora le foto vengono lette solo da Gemini di Google: non passano più anche dal nostro server di lettura del testo."],

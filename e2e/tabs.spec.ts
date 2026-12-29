@@ -3,6 +3,8 @@ import { expect, test } from "@playwright/test";
 import { game } from "./fake-api";
 import { installFakeCamera } from "./fake-camera";
 
+import { RELEASES } from "../lib/changelog";
+
 const wingspan = game({ bggId: 266192, name: "Wingspan", yearPublished: 2019, ratingAverage: 8.0, usersRated: 120_000 });
 const wingspanAsia = game({ bggId: 366161, name: "Wingspan Asia", ratingAverage: 7.9 });
 
@@ -123,8 +125,8 @@ test.describe("on a computer", () => {
     await page.getByRole("link", { name: "Nouveautés" }).click();
     await expect(page).toHaveURL(/\/fr\/changelog$/);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Nouveautés");
-    await expect(page.getByTestId("release").first()).toContainText("Version 1.1.1");
-    await expect(page.getByTestId("release").first()).toContainText("6 novembre 2026");
+    await expect(page.getByTestId("release").first()).toContainText(`Version ${RELEASES[0].version}`);
+    await expect(page.getByTestId("release").last()).toContainText("2 novembre 2026");
     await expect(page.getByTestId("tab-bar")).toBeHidden();
   });
 });

@@ -32,9 +32,9 @@ export async function upsertGames(rows: BggGame[]): Promise<GameCard[]> {
 
 /**
  * Games by BGG id, in the order asked. Missing or week-old rows are fetched from BGG, 20 per call (one call
- * for a photo; a few for a ranking list); if BGG is down, stale rows are still returned rather than failing.
+ * for a photo; a few for a ranking list); if BGG is down, or `signal` aborts, stale rows are still returned rather than failing.
  */
-export async function getGames(ids: number[]): Promise<GameCard[]> {
+export async function getGames(ids: number[], signal?: AbortSignal): Promise<GameCard[]> {
   if (!ids.length) return [];
   const cached = await db.select().from(games).where(inArray(games.bggId, ids));
   const byId = new Map(cached.map((g) => [g.bggId, g]));
@@ -48,7 +48,7 @@ export async function getGames(ids: number[]): Promise<GameCard[]> {
   if (stale.length) {
     try {
       for (let i = 0; i < stale.length; i += MAX_THING_IDS) {
-        for (const game of await upsertGames(await fetchGames(stale.slice(i, i + MAX_THING_IDS)))) byId.set(game.bggId, game);
+        for (const game of await upsertGames(await fetchGames(stale.slice(i, i + MAX_THING_IDS), signal))) byId.set(game.bggId, game);
       }
     } catch (error) {
       if (stale.every((id) => !byId.has(id))) throw error;

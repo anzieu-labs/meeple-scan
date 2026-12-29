@@ -311,6 +311,7 @@ export const zhHans: Dictionary = {
     intro: "Meeple Scan的每个版本及其改动，按从新到旧排列。",
     version: "版本 {version}",
     releases: {
+      "1.2.2": ["拍摄整个书架的照片不会再卡住：即使BoardGameGeek响应缓慢，你仍能看到已经找到的游戏。"],
       "1.2.1": ["隐私页面已更新：不再提及我们自己的文字识别服务器，自1.1.2版本起照片就不再经过它。"],
       "1.2.0": ["在 Facebook、LinkedIn 或聊天中分享 Meeple Scan 链接时，预览现在会使用你的语言，并展示应用的界面。"],
       "1.1.2": ["现在照片只由Google的Gemini识别，不再经过我们自己的文字识别服务器。"],

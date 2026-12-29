@@ -320,6 +320,7 @@ export const en = {
     version: "Version {version}",
     /** What each version changed, for people using the app (not a commit log). Newest first, matching RELEASES. */
     releases: {
+      "1.2.2": ["Photos of a full shelf no longer get stuck: when BoardGameGeek is slow to answer, you still get the games found so far."],
       "1.2.1": ["The privacy page is up to date: it no longer mentions our own text-reading server, which photos stopped going through in version 1.1.2."],
       "1.2.0": ["When you share a Meeple Scan link on Facebook, LinkedIn or in a chat, its preview is now in your language and shows the app's screens."],
       "1.1.2": ["Photos are now read by Google's Gemini alone: they no longer go through our own text-reading server too."],

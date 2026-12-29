@@ -383,6 +383,9 @@ export const fr: Dictionary = {
       "Chaque version de Meeple Scan, de la plus récente à la plus ancienne, et ce qu'elle a changé.",
     version: "Version {version}",
     releases: {
+      "1.2.2": [
+        "Les photos d'une étagère entière ne restent plus bloquées\u00a0: quand BoardGameGeek met du temps à répondre, tu gardes les jeux déjà trouvés.",
+      ],
       "1.2.1": [
         "La page de confidentialité est à jour\u00a0: elle ne parle plus de notre propre serveur de lecture de texte, par lequel tes photos ne passent plus depuis la version 1.1.2.",
       ],

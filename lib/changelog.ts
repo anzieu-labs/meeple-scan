@@ -4,6 +4,7 @@
  * the newest one is package.json's version (checked by a test).
  */
 export const RELEASES = [
+  { version: "1.2.2", date: "2026-12-28" },
   { version: "1.2.1", date: "2026-11-30" },
   { version: "1.2.0", date: "2026-11-21" },
   { version: "1.1.2", date: "2026-11-17" },
